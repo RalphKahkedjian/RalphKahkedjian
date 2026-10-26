@@ -3,7 +3,7 @@
 
 ### Software Engineer | Backend Development & Agentic AI
 
-I'm a Computer Science student and software developer based in Lebanon, passionate about building reliable backend systems, AI-powered applications, and real-world software solutions.
+I'm a software developer based in Lebanon, passionate about building reliable backend systems, AI-powered applications, and real-world software solutions.
 
 My experience spans backend APIs, full-stack development, retrieval-augmented generation (RAG), and AI agents that interact with tools and application data.
 
