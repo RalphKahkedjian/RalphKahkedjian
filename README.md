@@ -1,67 +1,63 @@
-# Hi, I'm Ralph Kahkedjian 👋
- 
-### Software Engineer | Python, FastAPI & Agentic AI
- 
-I'm a software engineer based in Beirut, Lebanon. I build backend systems and AI agents that work with real tools and real data: logs, codebases, databases and financial workflows.
- 
-My work spans backend APIs, retrieval-augmented generation (RAG), tool-calling agents and full-stack applications, including an iOS app published on the App Store.
- 
+# Ralph Kahkedjian
+
+**Software Engineer · C++ · Python · Laravel**
+
+Software engineer based in Beirut, Lebanon. I work across systems programming in modern C++, backend services in Python and PHP, and AI agents that operate on real tools and data: logs, codebases, databases and financial workflows.
+
+[Portfolio](https://ralphkahkedjian.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ralph-kahkedjian-b88361336) · [Email](mailto:ralph.kahkedjian@hotmail.com)
+
 ---
- 
-### 🚀 Featured Work
- 
-#### 📱 TabkhaGo: Published iOS App
-<!-- TODO: replace with the real App Store URL and describe what YOU built (features, integrations, etc.) -->
-An iOS application available on the Apple App Store. I contributed to its development and release.
-**[View on the App Store](https://apps.apple.com/)** · *Source code private*
- 
-#### 🔍 [AI Incident Investigator](https://github.com/RalphKahkedjian/incident-investigator-ai)
-An AI agent that investigates production incidents. It reads application logs, inspects source code and examines Git history to find likely root causes and suggest fixes.
-`Python` `LangChain` `Agentic AI` `Tool Calling`
- 
-#### 🤖 [Ralvia AI](https://github.com/RalphKahkedjian/Ralvia) · **[Live App](https://ralvia.vercel.app)**
-An AI-powered financial operations assistant that helps small and medium-sized businesses streamline their finance workflows.
-<!-- TODO: if the agent logic is in Python, add `Python` and `AI Agents` tags -->
-`TypeScript` `AI` `FinTech`
- 
-#### 💬 Tunak: AI-Native Social Platform *(in progress)*
-<!-- TODO: adjust this to what you're comfortable sharing about the project -->
-Building the backend API for a playful AI-native social platform.
-`TypeScript` `NestJS` `PostgreSQL` · *Source code private*
- 
-#### 📈 [QuantRisk](https://github.com/RalphKahkedjian/QuantRisk)
-A C++17 pricing and risk engine for financial instruments: bond and option pricing, Greeks and Value at Risk. Developed test-first with a CI pipeline.
-`C++17` `CMake` `GoogleTest` `Jenkins` `TDD`
- 
-#### 💳 [LedgerWise](https://github.com/RalphKahkedjian/LedgerWise)
-A full-stack digital wallet with JWT authentication, password hashing, balance management and financial transactions. A mobile app is in progress.
+
+## Featured work
+
+### [QuantRisk](https://github.com/RalphKahkedjian/QuantRisk)
+A C++17 pricing and risk engine for financial instruments. Prices bonds by discounting cash flows and European options with Black-Scholes, aggregates long and short trades into a portfolio, and computes historical Value at Risk. Includes a yield curve with binary-search interpolation and an O(n) VaR quantile using `std::nth_element`. Unit-tested with GoogleTest and built on Linux with warnings as errors in Jenkins and GitHub Actions.
+
+`C++17` `CMake` `GoogleTest` `Jenkins` `Docker` `GitHub Actions`
+
+### [AI Incident Investigator](https://github.com/RalphKahkedjian/incident-investigator-ai)
+An AI agent that investigates production incidents. It reads application logs, inspects source code and examines Git history to identify likely root causes and suggest fixes.
+
+`Python` `LangChain` `AI Agents` `Tool Calling`
+
+### [LedgerWise](https://github.com/RalphKahkedjian/LedgerWise)
+A full-stack digital wallet with JWT authentication, password hashing, balance management and financial transactions. A React Native mobile client is in progress.
+
 `C#` `ASP.NET Core` `EF Core` `Next.js` `React Native` `Docker`
- 
-➡️ More projects in my [repositories](https://github.com/RalphKahkedjian?tab=repositories).
- 
+
+### TabkhaGo
+<!-- TODO: add the real App Store link and one sentence on what you built (features, integrations) -->
+An iOS application published on the Apple App Store. I contributed to its development and release.
+
+[App Store](https://apps.apple.com/) · Source code private
+
+### [Ralvia](https://github.com/RalphKahkedjian/Ralvia)
+An AI-powered financial operations assistant that helps small and medium-sized businesses streamline their finance workflows. [Live app](https://ralvia.vercel.app)
+
+`TypeScript` `AI Agents` `FinTech`
+
+### [Valet Watch](https://github.com/RalphKahkedjian/valet-watch_lb)
+A full-stack valet parking management system with parking sessions, vehicle tracking, payments, complaints and AI-assisted vehicle damage records.
+
+`Laravel` `PHP` `Flutter` `Dart` `REST APIs`
+
+**Also:** [Yandex](https://github.com/RalphKahkedjian/Yandex), a C++ taxi booking simulation built on custom data structures · [Finance Tracker](https://github.com/RalphKahkedjian/finance-tracker), built with Laravel and Next.js · Tunak, the backend API for an AI-native social platform (NestJS, PostgreSQL, in progress) · [All repositories](https://github.com/RalphKahkedjian?tab=repositories)
+
 ---
- 
-### 🛠️ Tech Stack
- 
-**Languages:** Python · C++ · C# · PHP · TypeScript · JavaScript . Dart . Common Lisp · SQL
- 
-**Backend:** FastAPI · ASP.NET Core · Laravel · REST APIs
- 
-**AI & Data:** LangChain · AI Agents · RAG · ChromaDB · PostgreSQL · MySQL
- 
-**Frontend & Mobile:** React · Next.js · Tailwind CSS · Flutter · React Native
- 
-**Tools & DevOps:** Git · Docker · GitHub Actions · Jenkins · CMake · GoogleTest · Linux
- 
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Languages | C++ · Python · PHP · C# · TypeScript · JavaScript · Dart · SQL |
+| C++ tooling | CMake · Ninja · GCC · GDB · GoogleTest |
+| Backend | FastAPI · Laravel · ASP.NET Core · NestJS · REST APIs |
+| AI and data | LangChain · AI agents · RAG · ChromaDB · PostgreSQL · MySQL |
+| Frontend and mobile | React · Next.js · Tailwind CSS · Flutter · React Native |
+| DevOps | Git · Docker · Jenkins · GitHub Actions · Linux |
+
 ---
- 
-### 🎯 Currently Focusing On
- 
-- Building practical AI agents and RAG applications
-- Backend architecture, APIs and system design
-- Docker, CI/CD, testing and deployment
-- Data structures and algorithms with C++
----
- 
-*Always learning, building, and improving.* · [Portfolio](https://ralphkahkedjian.netlify.app/)
- 
+
+## Currently focusing on
+
+Deepening my modern C++ and data structures and algorithms, designing scalable backend systems, and building AI agents that turn real tools and data into useful automation, with clean, tested code shipped through CI/CD on Linux.
