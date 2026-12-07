@@ -4,7 +4,7 @@
 
 Software engineer based in Beirut, Lebanon. I work across systems programming in modern C++, backend services in Python and PHP, and AI agents that operate on real tools and data: logs, codebases, databases and financial workflows.
 
-[Portfolio](https://ralphkahkedjian.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ralph-kahkedjian-b88361336) · [Email](mailto:ralph.kahkedjian@hotmail.com)
+[Portfolio](https://ralphkahkedjian.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ralph-kahkedjian-b88361336) · [Email](mailto:ralph.kahkedjian@hotmail.com)
 
 ---
 
