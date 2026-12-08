@@ -25,7 +25,7 @@ A full-stack digital wallet application built with ASP.NET Core, Next.js, and Re
 
 `C#` `ASP.NET Core` `EF Core` `Next.js` `React Native` `Docker`
 
-### [TabkhaGo]([https://apps.apple.com/](https://apps.apple.com/qa/app/tabkhago/id6749336140))
+### [TabkhaGo](https://apps.apple.com/qa/app/tabkhago/id6749336140)
 <!-- TODO: add the real App Store link and one sentence on what you built (features, integrations) -->
 A full-stack food delivery mobile application built with Flutter, Laravel, and MySQL, featuring restaurant discovery, menu browsing, user authentication, and seamless ordering. Integrated RESTful APIs to connect the mobile application with the backend, delivering a smooth and responsive food ordering experience.
 
