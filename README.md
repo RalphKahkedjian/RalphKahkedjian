@@ -51,10 +51,11 @@ A full-stack valet parking management system with parking sessions, vehicle trac
 | --- | --- |
 | Languages | C++ · Python · PHP · C# · TypeScript · JavaScript · Dart · SQL |
 | C++ tooling | CMake · Ninja · GCC · GDB · GoogleTest |
-| Backend | FastAPI · Laravel · ASP.NET Core · NestJS · REST APIs |
-| AI and data | LangChain · AI agents · RAG · ChromaDB · PostgreSQL · MySQL |
+| Backend | FastAPI · Laravel · ASP.NET Core · REST APIs |
+| AI and data | LangChain · AI agents · RAG · LLM tool calling |
 | Frontend and mobile | React · Next.js · Tailwind CSS · Flutter · React Native |
-| DevOps | Git · Docker · Jenkins · GitHub Actions · Linux |
+| Database | PostgreSQL · MySQL · SQLite · ChromaDB |
+| DevOps | CI/CD · Docker · Jenkins · Git · GitHub Actions · Linux |
 
 ---
 
