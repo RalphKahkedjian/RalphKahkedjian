@@ -25,11 +25,9 @@ A full-stack digital wallet application built with ASP.NET Core, Next.js, and Re
 
 `C#` `ASP.NET Core` `EF Core` `Next.js` `React Native` `Docker`
 
-### [TabkhaGo](https://apps.apple.com/)
+### [TabkhaGo]([https://apps.apple.com/](https://apps.apple.com/qa/app/tabkhago/id6749336140))
 <!-- TODO: add the real App Store link and one sentence on what you built (features, integrations) -->
-An iOS application published on the Apple App Store. I contributed to its development and release.
-
-[App Store](https://apps.apple.com/) · Source code private
+A full-stack food delivery mobile application built with Flutter, Laravel, and MySQL, featuring restaurant discovery, menu browsing, user authentication, and seamless ordering. Integrated RESTful APIs to connect the mobile application with the backend, delivering a smooth and responsive food ordering experience.
 
 ### [Ralvia](https://github.com/RalphKahkedjian/Ralvia)
 An AI-powered financial operations assistant that helps small and medium-sized businesses streamline their finance workflows. [Live app](https://ralvia.vercel.app)
