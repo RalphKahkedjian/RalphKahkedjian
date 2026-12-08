@@ -21,11 +21,11 @@ An AI agent that investigates production incidents. It reads application logs, i
 `Python` `LangChain` `AI Agents` `Tool Calling`
 
 ### [LedgerWise](https://github.com/RalphKahkedjian/LedgerWise)
-A full-stack digital wallet with JWT authentication, password hashing, balance management and financial transactions. A React Native mobile client is in progress.
+A full-stack digital wallet application built with ASP.NET Core, Next.js, and React Native. Features secure JWT authentication, user registration, balance management, and financial transactions, with AI-powered agents integrated into the mobile experience.
 
 `C#` `ASP.NET Core` `EF Core` `Next.js` `React Native` `Docker`
 
-### TabkhaGo
+### [TabkhaGo](https://apps.apple.com/)
 <!-- TODO: add the real App Store link and one sentence on what you built (features, integrations) -->
 An iOS application published on the Apple App Store. I contributed to its development and release.
 
