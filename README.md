@@ -80,49 +80,31 @@ logs, codebases, databases and financial workflows.
 <table>
   <tr>
     <td width="170"><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=cpp,py,php,cs,ts,js,dart&theme=dark" height="40" alt="C++, Python, PHP, C#, TypeScript, JavaScript, Dart" /><br />
-      <sub>C++ · Python · PHP · C# · TypeScript · JavaScript · Dart · SQL</sub>
-    </td>
+    <td>C++ · Python · PHP · C# · TypeScript · JavaScript · Dart · SQL</td>
   </tr>
   <tr>
     <td><b>C++ tooling</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=cmake&theme=dark" height="40" alt="CMake" /><br />
-      <sub>CMake · Ninja · GCC · GDB · GoogleTest</sub>
-    </td>
+    <td>CMake · Ninja · GCC · GDB · GoogleTest</td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=fastapi,laravel,dotnet,nestjs&theme=dark" height="40" alt="FastAPI, Laravel, ASP.NET Core, NestJS" /><br />
-      <sub>FastAPI · Laravel · ASP.NET Core · NestJS · REST APIs</sub>
-    </td>
+    <td>FastAPI · Laravel · ASP.NET Core · REST APIs</td>
   </tr>
   <tr>
     <td><b>AI and data</b></td>
-    <td><sub>LangChain · AI agents · RAG · LLM tool calling</sub></td>
+    <td>LangChain · AI agents · RAG · LLM tool calling</td>
   </tr>
   <tr>
     <td><b>Frontend and mobile</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter&theme=dark" height="40" alt="React, Next.js, Tailwind CSS, Flutter" /><br />
-      <sub>React · Next.js · Tailwind CSS · Flutter · React Native</sub>
-    </td>
+    <td>React · Next.js · Tailwind CSS · Flutter · React Native</td>
   </tr>
   <tr>
     <td><b>Database</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" height="40" alt="PostgreSQL, MySQL, SQLite" /><br />
-      <sub>PostgreSQL · MySQL · SQLite · ChromaDB</sub>
-    </td>
+    <td>PostgreSQL · MySQL · SQLite · ChromaDB</td>
   </tr>
   <tr>
     <td><b>DevOps</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,git,linux&theme=dark" height="40" alt="Docker, Jenkins, GitHub Actions, Git, Linux" /><br />
-      <sub>CI/CD · Docker · Jenkins · Git · GitHub Actions · Linux</sub>
-    </td>
+    <td>CI/CD · Docker · Jenkins · Git · GitHub Actions · Linux</td>
   </tr>
 </table>
 
