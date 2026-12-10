@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ralph 👋
+# Hi, I'm Ralph
 
 **Software Engineer · C++ · Python · Laravel**
 
@@ -40,11 +40,9 @@ Web and mobile products built end to end, from REST APIs and databases to the ap
 - **[LedgerWise](https://github.com/RalphKahkedjian/LedgerWise)**: digital wallet with ASP.NET Core and React Native
 - **[Finance Tracker](https://github.com/RalphKahkedjian/finance-tracker)**: personal finance with Laravel and Next.js
 
-> 🚧 Also building **Tunak**, the backend API for an AI-native social platform (NestJS, PostgreSQL).
-
 ---
 
-## 🧰 Tech stack
+## Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,php,cs,ts,js,dart&perline=7" alt="Languages" /><br /><br />
