@@ -14,9 +14,9 @@ Based in Beirut, Lebanon. I work on systems programming in modern C++, backend s
 
 ---
 
-## 🛠️ What I build
+## What I build
 
-### ⚙️ Systems in C++
+### Systems in C++
 
 Simulation and pricing engines in modern C++, built with CMake, tested with GoogleTest and run through Jenkins CI.
 
@@ -24,7 +24,7 @@ Simulation and pricing engines in modern C++, built with CMake, tested with Goog
 - **[Kahrix](https://github.com/RalphKahkedjian/kahrix)**: power-cut forecasting for solar, battery, EDL and generators
 - **[Yandex](https://github.com/RalphKahkedjian/Yandex)**: taxi booking simulation on custom data structures
 
-### 🤖 AI agents
+### AI agents
 
 Agents that call real tools instead of guessing. They read logs, code, files and financial data to get work done.
 
@@ -32,7 +32,7 @@ Agents that call real tools instead of guessing. They read logs, code, files and
 - **[Ralvia](https://github.com/RalphKahkedjian/Ralvia)**: finance operations assistant for small businesses
 - **[AI Console Assistant](https://github.com/RalphKahkedjian/ai-console-assistant)**: terminal coding assistant with file tools
 
-### 📱 Full-stack and mobile
+### Full-stack and mobile
 
 Web and mobile products built end to end, from REST APIs and databases to the app people use.
 
