@@ -56,7 +56,7 @@ Web and mobile products built end to end, from REST APIs and databases to the ap
 
 ---
 
-## 🎯 Currently focusing on
+## Currently focusing on
 
 - Getting deeper into modern C++, data structures and algorithms
 - Designing backend systems that scale
