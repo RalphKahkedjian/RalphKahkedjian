@@ -18,11 +18,11 @@ Based in Beirut, Lebanon. I work on systems programming in modern C++, backend s
 
 ### Systems in C++
 
-Simulation and pricing engines in modern C++, built with CMake, tested with GoogleTest and run through Jenkins CI.
+Simulation engines, pricing engines and domain models in modern C++, built with CMake, tested with GoogleTest and run through Jenkins CI.
 
 - **[QuantRisk](https://github.com/RalphKahkedjian/QuantRisk)**: bond and option pricing, Greeks, Value at Risk
 - **[Kahrix](https://github.com/RalphKahkedjian/kahrix)**: power-cut forecasting for solar, battery, EDL and generators
-- **[Yandex](https://github.com/RalphKahkedjian/Yandex)**: taxi booking simulation on custom data structures
+- **[VetClinic](https://github.com/RalphKahkedjian/vetclinic)**: veterinary clinic system with polymorphic pets, smart-pointer ownership and observer notifications
 
 ### AI agents
 
