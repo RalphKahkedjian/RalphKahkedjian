@@ -20,9 +20,9 @@ Based in Beirut, Lebanon. I work on systems programming in modern C++, backend s
 
 Simulation engines, pricing engines and domain models in modern C++, built with CMake, tested with GoogleTest and run through Jenkins CI.
 
-- **[QuantRisk](https://github.com/RalphKahkedjian/QuantRisk)**: bond and option pricing, Greeks, Value at Risk
-- **[Kahrix](https://github.com/RalphKahkedjian/kahrix)**: power-cut forecasting for solar, battery, EDL and generators
 - **[VetClinic](https://github.com/RalphKahkedjian/vetclinic)**: veterinary clinic system with polymorphic pets, smart-pointer ownership and observer notifications
+- **[Kahrix](https://github.com/RalphKahkedjian/kahrix)**: power-cut forecasting for solar, battery, EDL and generators
+- **[QuantRisk](https://github.com/RalphKahkedjian/QuantRisk)**: bond and option pricing, Greeks, Value at Risk
 
 ### AI agents
 
