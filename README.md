@@ -18,11 +18,12 @@ Based in Beirut, Lebanon. I work on systems programming in modern C++, backend s
 
 ### Systems in C++
 
-Simulation engines, pricing engines and domain models in modern C++, built with CMake, tested with GoogleTest and run through Jenkins CI.
+Databases, simulation engines, pricing engines and domain models in modern C++, built with CMake, tested with GoogleTest and Catch2, and run through Jenkins and GitHub Actions CI.
 
-- **[VetClinic](https://github.com/RalphKahkedjian/vet-clinic)**: veterinary clinic system with polymorphic pets, smart-pointer ownership and observer notifications
-- **[Kahrix](https://github.com/RalphKahkedjian/kahrix)**: power-cut forecasting for solar, battery, EDL and generators
+- **[KVLite](https://github.com/RalphKahkedjian/kvlite)**: key-value database built from scratch, with file persistence, a command-line interface and unit tests
 - **[QuantRisk](https://github.com/RalphKahkedjian/QuantRisk)**: bond and option pricing, Greeks, Value at Risk
+- **[Kahrix](https://github.com/RalphKahkedjian/kahrix)**: power-cut forecasting for solar, battery, EDL and generators
+- **[VetClinic](https://github.com/RalphKahkedjian/vet-clinic)**: veterinary clinic system with polymorphic pets, smart-pointer ownership and observer notifications
 
 ### AI agents
 
@@ -51,7 +52,7 @@ Web and mobile products built end to end, from REST APIs and databases to the ap
 </p>
 
 <p align="center">
-  <sub><b>Also:</b> SQL · Ninja · GCC · GDB · GoogleTest · LangChain · RAG · LLM tool calling · ChromaDB · React Native · CI/CD</sub>
+  <sub><b>Also:</b> SQL · Ninja · GCC · GDB · GoogleTest · Catch2 · CTest · LangChain · RAG · LLM tool calling · ChromaDB · React Native · CI/CD</sub>
 </p>
 
 ---
@@ -59,7 +60,7 @@ Web and mobile products built end to end, from REST APIs and databases to the ap
 ## Currently focusing on
 
 - Getting deeper into modern C++, data structures and algorithms
-- Designing backend systems that scale
+- Building storage systems from scratch: persistence, logging and crash safety
 - Building AI agents that turn real tools and data into useful automation
 - Writing clean, tested code shipped through CI/CD on Linux
 
