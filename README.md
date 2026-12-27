@@ -58,13 +58,6 @@ Web and mobile products built end to end, from REST APIs and databases to the ap
 
 ---
 
-## Currently focusing on
-
-- Getting deeper into modern C++, data structures and algorithms
-- Building storage systems from scratch: persistence, logging and crash safety
-- Building AI agents that turn real tools and data into useful automation
-- Writing clean, tested code shipped through CI/CD on Linux
-
 <div align="center">
 
 <br />
