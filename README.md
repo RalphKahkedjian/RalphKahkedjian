@@ -2,7 +2,7 @@
 
 # Hi, I'm Ralph Kahkedjian
 
-**Software Engineer · C++ · Python · Laravel**
+**Software Engineer · C++ · Python · AI agents**
 
 Based in Beirut, Lebanon. I work on systems programming in modern C++, backend services in Python and PHP, and AI agents that work with real tools and data: logs, codebases, databases and financial workflows.
 
