@@ -24,6 +24,7 @@ Databases, simulation engines, pricing engines and domain models in modern C++, 
 - **[QuantRisk](https://github.com/RalphKahkedjian/QuantRisk)**: bond and option pricing, Greeks, Value at Risk
 - **[Kahrix](https://github.com/RalphKahkedjian/kahrix)**: power-cut forecasting for solar, battery, EDL and generators
 - **[VetClinic](https://github.com/RalphKahkedjian/vet-clinic)**: veterinary clinic system with polymorphic pets, smart-pointer ownership and observer notifications
+- **[RunwayCtl](https://github.com/RalphKahkedjian/runwayctl)**: airport control tower simulation in C++14, with a runway state machine, an O(1) bucket priority queue for emergencies and a Jenkins pipeline
 
 ### AI agents
 
